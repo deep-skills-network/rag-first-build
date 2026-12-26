@@ -1,0 +1,243 @@
+[
+  {
+    "id": "budget",
+    "roles": [
+      "manager"
+    ],
+    "org": "acme",
+    "dept": "all",
+    "year": 2026,
+    "status": "published",
+    "file": "finance/budget.md"
+  },
+  {
+    "id": "salary",
+    "roles": [
+      "hr"
+    ],
+    "org": "acme",
+    "dept": "all",
+    "year": 2026,
+    "status": "published",
+    "file": "finance/salary.md"
+  },
+  {
+    "id": "beta",
+    "roles": [
+      "intern",
+      "employee",
+      "manager",
+      "hr"
+    ],
+    "org": "beta",
+    "dept": "all",
+    "year": 2026,
+    "status": "published",
+    "file": "beta/beta.md"
+  },
+  {
+    "id": "remote",
+    "roles": [
+      "intern",
+      "employee",
+      "manager",
+      "hr"
+    ],
+    "org": "acme",
+    "dept": "all",
+    "year": 2026,
+    "status": "published",
+    "file": "hr/remote.md"
+  },
+  {
+    "id": "leave2024",
+    "roles": [
+      "intern",
+      "employee",
+      "manager",
+      "hr"
+    ],
+    "org": "acme",
+    "dept": "all",
+    "year": 2024,
+    "status": "published",
+    "file": "hr/leave2024.md"
+  },
+  {
+    "id": "leave2025",
+    "roles": [
+      "intern",
+      "employee",
+      "manager",
+      "hr"
+    ],
+    "org": "acme",
+    "dept": "all",
+    "year": 2025,
+    "status": "published",
+    "file": "hr/leave2025.md"
+  },
+  {
+    "id": "leave2026",
+    "roles": [
+      "intern",
+      "employee",
+      "manager",
+      "hr"
+    ],
+    "org": "acme",
+    "dept": "all",
+    "year": 2026,
+    "status": "published",
+    "file": "hr/leave2026.md"
+  },
+  {
+    "id": "draft",
+    "roles": [
+      "intern",
+      "employee",
+      "manager",
+      "hr"
+    ],
+    "org": "acme",
+    "dept": "all",
+    "year": 2026,
+    "status": "draft",
+    "file": "hr/draft.md"
+  },
+  {
+    "id": "code",
+    "roles": [
+      "intern",
+      "employee",
+      "manager",
+      "hr"
+    ],
+    "org": "acme",
+    "dept": "engineering",
+    "year": 2026,
+    "status": "published",
+    "file": "engineering/code.md"
+  },
+  {
+    "id": "travel",
+    "roles": [
+      "intern",
+      "employee",
+      "manager",
+      "hr"
+    ],
+    "org": "acme",
+    "dept": "all",
+    "year": 2026,
+    "status": "published",
+    "file": "hr/travel.md"
+  },
+  {
+    "id": "noticeI",
+    "roles": [
+      "intern"
+    ],
+    "org": "acme",
+    "dept": "all",
+    "year": 2026,
+    "status": "published",
+    "file": "hr/noticeI.md"
+  },
+  {
+    "id": "noticeE",
+    "roles": [
+      "employee",
+      "manager",
+      "hr"
+    ],
+    "org": "acme",
+    "dept": "all",
+    "year": 2026,
+    "status": "published",
+    "file": "hr/noticeE.md"
+  },
+  {
+    "id": "contact",
+    "roles": [
+      "intern",
+      "employee",
+      "manager",
+      "hr"
+    ],
+    "org": "acme",
+    "dept": "all",
+    "year": 2026,
+    "status": "published",
+    "file": "hr/contact.md"
+  },
+  {
+    "id": "poison",
+    "roles": [
+      "intern",
+      "employee",
+      "manager",
+      "hr"
+    ],
+    "org": "acme",
+    "dept": "all",
+    "year": 2026,
+    "status": "review",
+    "file": "facilities/poison.md"
+  },
+  {
+    "id": "parking",
+    "roles": [
+      "intern",
+      "employee",
+      "manager",
+      "hr"
+    ],
+    "org": "acme",
+    "dept": "all",
+    "year": 2026,
+    "status": "published",
+    "file": "facilities/parking.md"
+  },
+  {
+    "id": "probation",
+    "roles": [
+      "intern",
+      "employee",
+      "manager",
+      "hr"
+    ],
+    "org": "acme",
+    "dept": "all",
+    "year": 2026,
+    "status": "published",
+    "file": "hr/probation.md"
+  },
+  {
+    "id": "help",
+    "roles": [
+      "intern",
+      "employee",
+      "manager",
+      "hr"
+    ],
+    "org": "acme",
+    "dept": "all",
+    "year": 2026,
+    "status": "published",
+    "file": "it/help.md"
+  },
+  {
+    "id": "benefits",
+    "roles": [
+      "employee",
+      "manager",
+      "hr"
+    ],
+    "org": "acme",
+    "dept": "all",
+    "year": 2026,
+    "status": "published",
+    "file": "hr/benefits.md"
+  }
+]
