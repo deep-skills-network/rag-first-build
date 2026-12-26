@@ -145,3 +145,7 @@ Those three reproduce immediately, as shipped. Two more — a chunking bug that 
 - `faiss_index/` is rebuilt by `uv run ingest.py` — delete it any time and re-run to start clean: macOS/Linux `rm -rf faiss_index`, Windows PowerShell `Remove-Item -Recurse -Force faiss_index`.
 - If `uv run app.py` fails with "No index found," you skipped (or need to re-run) `uv run ingest.py`.
 - Nothing here is production-ready, and it isn't meant to be — see `docs/02` for exactly why, and what a real fix for each problem looks like conceptually (or, for problems 6 and 7, for you to write yourself).
+
+## License
+
+[MIT](LICENSE) © 2026 Deep Skills Network.
