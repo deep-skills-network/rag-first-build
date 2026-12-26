@@ -22,8 +22,8 @@ Every command below is given once; it's identical on Windows, macOS, and Linux u
 ## 1 · Scaffold the project
 
 ```bash
-uv init --name vanilla-rag-langchain --python 3.12
-cd vanilla-rag-langchain
+uv init --name rag-first-build --python 3.12
+cd rag-first-build
 rm -rf src README.md   # we don't need a packaged library, just two scripts
 ```
 
@@ -33,13 +33,13 @@ Windows PowerShell, same last line:
 Remove-Item -Recurse -Force src, README.md
 ```
 
-**Expect:** `uv init` prints a line like "Initialized project `vanilla-rag-langchain`", and a new `vanilla-rag-langchain/` folder appears with `pyproject.toml`, `README.md`, `src/`, and a `.python-version` file inside.
+**Expect:** `uv init` prints a line like "Initialized project `rag-first-build`", and a new `rag-first-build/` folder appears with `pyproject.toml`, `README.md`, `src/`, and a `.python-version` file inside.
 
 Edit `pyproject.toml` to drop the packaging bits uv added and add dependencies:
 
 ```toml
 [project]
-name = "vanilla-rag-langchain"
+name = "rag-first-build"
 version = "0.1.0"
 description = "Vanilla RAG from scratch: LangChain ingestion + retrieval, Gradio UI."
 requires-python = ">=3.12"
@@ -199,3 +199,19 @@ Continue to [`02-seven-production-problems.md`](02-seven-production-problems.md)
 - This is a teaching artifact, not a security boundary: no role checks, no input/output gating, no citation verification, no retry/backoff, no caching.
 - Chunking strategy here (fixed-size, character-based) is one reasonable default, not *the* right answer — see `02-seven-production-problems.md`, problem 4.
 - Not end-to-end tested with a real OpenAI key while preparing this guide — run it once yourself first.
+
+---
+
+## About the mentor
+
+**Sanjay Negi** brings 23+ years of industry experience and helps experienced software engineers and technology leaders transition into high-value AI roles, including **AI Engineer**, **Forward Deployed Engineer**, and **GenAI Architect**. He has trained more than 1,100 experienced engineers.
+
+<p align="center">
+  <img src="../assets/SkillUpWithSanjay.png" alt="SkillUp with Sanjay logo" width="60">
+</p>
+
+<p align="center">
+  <a href="https://www.sanjaynegi.in" target="_blank" rel="noopener noreferrer">Website</a>
+  &nbsp;&middot;&nbsp;
+  <a href="https://www.linkedin.com/in/sanjay-negi-ai/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+</p>

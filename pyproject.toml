@@ -1,5 +1,5 @@
 [project]
-name = "vanilla-rag-langchain"
+name = "rag-first-build"
 version = "0.1.0"
 description = "Vanilla RAG from scratch: LangChain ingestion + retrieval, Gradio UI."
 requires-python = ">=3.12"
