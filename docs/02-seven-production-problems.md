@@ -163,3 +163,19 @@ Run `build_index()` twice in a row (unchanged corpus) and print `CountingEmbeddi
 These seven span seven different categories of RAG failure — retrieval confidence, access control, untrusted input, chunking, stateful memory, index staleness, and ingestion cost — and every one of them showed up in an app you built from scratch in twenty minutes. None of them are exotic; all seven are things a real production RAG system has to get right, usually the hard way, usually after something went wrong in front of a customer (or on an invoice).
 
 The private course this repo is a teaser for walks through 201 of these, each with a live reproduction, a diagnosis, a verified fix, and a Git checkpoint — role-based and attribute-based access, document-level permissions and revocation, prompt-injection defenses, retrieval-quality tuning, async ingestion, streaming, caching, cost engineering, evaluation design, and incident response, building the same small app up into something genuinely production-shaped, one committed, tested step at a time.
+
+---
+
+## About the mentor
+
+**Sanjay Negi** brings 23+ years of industry experience and helps experienced software engineers and technology leaders transition into high-value AI roles, including **AI Engineer**, **Forward Deployed Engineer**, and **GenAI Architect**. He has trained more than 1,100 experienced engineers.
+
+<p align="center">
+  <img src="../assets/SkillUpWithSanjay.png" alt="SkillUp with Sanjay logo" width="60">
+</p>
+
+<p align="center">
+  <a href="https://www.sanjaynegi.in" target="_blank" rel="noopener noreferrer">Website</a>
+  &nbsp;&middot;&nbsp;
+  <a href="https://www.linkedin.com/in/sanjay-negi-ai/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+</p>

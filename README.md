@@ -23,8 +23,8 @@ This README is meant to be followed solo, with no one else around — every comm
 ### 1. Get the code
 
 ```bash
-git clone <this-repo-url>
-cd vanilla-rag-langchain       # or whatever you named the clone
+git clone https://github.com/deep-skills-network/rag-first-build.git
+cd rag-first-build             # or whatever you named the clone
 ```
 
 Identical on Windows, macOS, and Linux.
@@ -117,9 +117,11 @@ Those three reproduce immediately, as shipped. Two more — a chunking bug that 
 ```text
 .
 ├── README.md                          # this file
+├── LICENSE                             # MIT
 ├── ingest.py                          # data ingestion pipeline
 ├── app.py                             # RAG app + Gradio chat UI
 ├── knowledge_base/                    # 18 synthetic Markdown source documents
+├── assets/                             # logo etc. used in the docs
 ├── .env.example                       # copy to .env and fill in your key
 ├── pyproject.toml / uv.lock           # dependencies, locked
 └── docs/
@@ -149,3 +151,19 @@ Those three reproduce immediately, as shipped. Two more — a chunking bug that 
 ## License
 
 [MIT](LICENSE) © 2026 Deep Skills Network.
+
+---
+
+## About the mentor
+
+**Sanjay Negi** brings 23+ years of industry experience and helps experienced software engineers and technology leaders transition into high-value AI roles, including **AI Engineer**, **Forward Deployed Engineer**, and **GenAI Architect**. He has trained more than 1,100 experienced engineers.
+
+<p align="center">
+  <img src="assets/SkillUpWithSanjay.png" alt="SkillUp with Sanjay logo" width="60">
+</p>
+
+<p align="center">
+  <a href="https://www.sanjaynegi.in" target="_blank" rel="noopener noreferrer">Website</a>
+  &nbsp;&middot;&nbsp;
+  <a href="https://www.linkedin.com/in/sanjay-negi-ai/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+</p>
