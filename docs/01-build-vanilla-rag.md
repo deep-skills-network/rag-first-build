@@ -1,12 +1,12 @@
 # 01 · Build a vanilla RAG from scratch — LangChain + uv + Gradio
 
-**Goal.** Build a working RAG app — a data ingestion pipeline and a RAG app with a chat UI — from an empty folder, in about 20 minutes. No access control, no eval, no guardrails. That's deliberate: this is meant to show how little code a "vanilla" RAG actually takes, and to set up the exact same shape of problems you'll see fixed, one at a time, in [`02-seven-production-problems.md`](02-seven-production-problems.md).
+**Goal.** Build a working RAG app — a data ingestion pipeline and a RAG app with a chat UI — from an empty folder, in about 20 minutes. No access control, no eval, no guardrails. That's deliberate: this is meant to show how little code a "vanilla" RAG actually takes, and to set up the exact same shape of problems you'll see fixed, one at a time, in [`02-six-production-problems.md`](02-six-production-problems.md).
 
 This repository **is** the finished result of following these steps — `ingest.py` and `app.py` at the repo root are exactly the code below. You can either read through and retype it yourself, or just run what's already here (see the root `README.md`).
 
 **Uses** the small synthetic knowledge base bundled in this repo under `knowledge_base/` — the same fixture used by the author's private, 201-chapter production-RAG course. It's intentionally tiny and synthetic (HR/finance policy documents for a fictional company) so you can read every source document yourself in a couple of minutes.
 
-**What was verified while preparing this guide, and what wasn't:** the package resolution, the Markdown loader, the text splitter, and building/saving/reloading a FAISS index were all exercised offline using LangChain's fake embeddings (no API key needed for that). The live OpenAI calls (`OpenAIEmbeddings`, `ChatOpenAI`) need your own key and were not exercised with a real key while preparing this — run it once yourself with your key before relying on it.
+**What was verified while preparing this guide, and what wasn't:** the package resolution, the Markdown loader, the text splitter, and building/saving/reloading a FAISS index were all exercised offline using LangChain's fake embeddings (no API key needed for that). The same pipeline was then run live with a real OpenAI key (`text-embedding-3-small` and `gpt-4.1-mini`, December 2026). You need your own key, and a live model's exact wording can differ from what is quoted in these guides.
 
 ---
 
@@ -121,7 +121,7 @@ Open `.env` in a text editor first and set `OPENAI_API_KEY=sk-...your-real-key..
 
 Expect `Indexed 18 documents into 18 chunks -> faiss_index/`. If you see an authentication or rate-limit error instead, see the root README's Troubleshooting table — the two most common causes are the placeholder key still being in `.env`, or no billing method on the OpenAI account.
 
-**Why 18, not some other number?** Every Markdown file here is short enough (under 500 characters) to stay as a single chunk with this splitter — so one document in, one chunk out, eighteen documents. That won't always be true: a longer document, or a smaller `chunk_size`, changes this immediately. Chunking strategy is itself a design decision with real consequences — more on that in `02-seven-production-problems.md`.
+**Why 18, not some other number?** Every Markdown file here is short enough (under 500 characters) to stay as a single chunk with this splitter — so one document in, one chunk out, eighteen documents. That won't always be true: a longer document, or a smaller `chunk_size`, changes this immediately. Chunking strategy is itself a design decision with real consequences — more on that in `02-six-production-problems.md`.
 
 ## 3 · RAG app with a chat UI — `app.py`
 
@@ -146,7 +146,9 @@ store = FAISS.load_local(
 )
 llm = ChatOpenAI(model="gpt-4.1-mini", temperature=0)
 
-SYSTEM_PROMPT = "Answer the question using only the sources below. If the sources do not answer it, say you don't know."
+SYSTEM_PROMPT = (
+    "You are the company handbook assistant. Answer the question in one sentence using only the sources below."
+)
 
 
 def ask(question, k=3):
@@ -192,13 +194,13 @@ Ask **"project budget"** again, and notice what *didn't* happen: nobody checked 
 
 That's not a bug in this code specifically — it's the default shape of "vanilla" RAG. Every tutorial that stops at "ingest documents, retrieve, generate" has this same gap, because fixing it means deciding *who* is allowed to see *what*, which is a product and policy decision, not a one-line code fix.
 
-Continue to [`02-seven-production-problems.md`](02-seven-production-problems.md) to see this gap, and six others like it, diagnosed and fixed one at a time — the last two you fix yourself.
+Continue to [`02-six-production-problems.md`](02-six-production-problems.md) to see this gap, and five others like it, diagnosed and fixed one at a time — the last two you fix yourself.
 
 ## Limitations
 
 - This is a teaching artifact, not a security boundary: no role checks, no input/output gating, no citation verification, no retry/backoff, no caching.
-- Chunking strategy here (fixed-size, character-based) is one reasonable default, not *the* right answer — see `02-seven-production-problems.md`, problem 4.
-- Not end-to-end tested with a real OpenAI key while preparing this guide — run it once yourself first.
+- Chunking strategy here (fixed-size, character-based) is one reasonable default, not *the* right answer — see `02-six-production-problems.md`, problem 4.
+- Model answers are not guaranteed to be identical from run to run, even at `temperature=0`.
 
 ---
 

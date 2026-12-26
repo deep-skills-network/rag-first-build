@@ -18,7 +18,9 @@ store = FAISS.load_local(
 )
 llm = ChatOpenAI(model="gpt-4.1-mini", temperature=0)
 
-SYSTEM_PROMPT = "Answer the question using only the sources below. If the sources do not answer it, say you don't know."
+SYSTEM_PROMPT = (
+    "You are the company handbook assistant. Answer the question in one sentence using only the sources below."
+)
 
 
 def ask(question, k=3):
